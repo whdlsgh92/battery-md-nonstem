@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0e1a31"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7cf7c5"/>
+      <stop offset="1" stop-color="#75a7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="240" cy="180" r="180" fill="#75a7ff" opacity=".18"/>
+  <circle cx="980" cy="160" r="220" fill="#7cf7c5" opacity=".14"/>
+  <text x="80" y="250" fill="#e6edf7" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="56" font-weight="800">
+    Battery Microdegree (MD)
+  </text>
+  <text x="80" y="318" fill="#a8b3c7" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="34">
+    Non-STEM expansion · 9 credits · Scholarship up to 1.2M KRW
+  </text>
+  <rect x="80" y="392" width="420" height="86" rx="43" fill="url(#g)"/>
+  <text x="120" y="450" fill="#061019" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="800">
+    Apply now
+  </text>
+</svg>
